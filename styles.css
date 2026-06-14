@@ -1,0 +1,26 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#background {
+    background-image: url(sophie-turner-LZVmvKlchM0-unsplash\ \(1\).jpg);
+    background-size: cover;
+    background-position: center center;
+    height: 100vh;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    z-index: -1;
+}
+
+h1 {
+    color: white;
+    text-align: center;
+    background: rgba(0, 0, 0, 0.279);
+    padding: 10px;
+}
+
